@@ -1,4 +1,4 @@
-# Federated LSTM for 2.5 s Ahead Acceleration Prediction (a1 Only)
+# Federated LSTM for 2.5 s Ahead Acceleration Prediction
 
 This repository contains a Flower-based federated learning setup for predicting
 vehicle acceleration 2.5 seconds into the future using only the follower
